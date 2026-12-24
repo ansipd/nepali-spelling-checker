@@ -1,0 +1,119 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-devanagari: "Noto Sans Devanagari", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-crimson-accent: #b91c1c;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html.dark,
+  html.dark body {
+    background-color: #0b1120;
+    color: #f1f5f9;
+  }
+
+  ::selection {
+    background-color: rgba(185, 28, 28, 0.16);
+    color: #0f172a;
+  }
+
+  html.dark ::selection {
+    background-color: rgba(239, 68, 68, 0.28);
+    color: #f8fafc;
+  }
+}
+
+.font-devanagari {
+  font-family: "Noto Sans Devanagari", "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Underlines for spelling/context/conversion/hygiene spans inside editor */
+.spell-underline-spelling {
+  text-decoration-line: underline;
+  text-decoration-style: wavy;
+  text-decoration-color: #b91c1c;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+  background-color: rgba(185, 28, 28, 0.06);
+  border-radius: 2px;
+}
+
+.dark .spell-underline-spelling {
+  text-decoration-color: #f87171;
+  background-color: rgba(248, 113, 113, 0.12);
+}
+
+.spell-underline-context,
+.spell-underline-padyog,
+.spell-underline-grammar {
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+  text-decoration-color: #b45309;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+  background-color: rgba(180, 83, 9, 0.06);
+  border-radius: 2px;
+}
+
+.dark .spell-underline-context,
+.dark .spell-underline-padyog,
+.dark .spell-underline-grammar {
+  text-decoration-color: #fbbf24;
+  background-color: rgba(251, 191, 36, 0.12);
+}
+
+.spell-underline-romanized,
+.spell-underline-mpp {
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: #4338ca;
+  text-decoration-thickness: 1.75px;
+  text-underline-offset: 4px;
+  background-color: rgba(67, 56, 202, 0.06);
+  border-radius: 2px;
+}
+
+.dark .spell-underline-romanized,
+.dark .spell-underline-mpp {
+  text-decoration-color: #818cf8;
+  background-color: rgba(129, 140, 248, 0.12);
+}
+
+.spell-underline-punctuation,
+.spell-underline-style {
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: #475569;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+  background-color: rgba(71, 85, 105, 0.07);
+  border-radius: 2px;
+}
+
+.dark .spell-underline-punctuation,
+.dark .spell-underline-style {
+  text-decoration-color: #94a3b8;
+  background-color: rgba(148, 163, 184, 0.14);
+}

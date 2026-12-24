@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#B91C1C"/>
+  <rect x="36" y="36" width="440" height="440" rx="72" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="6"/>
+  <text x="256" y="318" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans Devanagari, system-ui, sans-serif" font-size="250" font-weight="700">अ</text>
+  <path d="M148 378 Q174 358 200 378 T252 378 T304 378 T356 378" fill="none" stroke="#FDE68A" stroke-width="14" stroke-linecap="round"/>
+</svg>

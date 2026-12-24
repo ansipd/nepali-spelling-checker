@@ -1,0 +1,6 @@
+{
+  "name": "NepSpell",
+  "description": "Offline open-source Nepali spelling studio bridging Devanagari Unicode, Madan Puraskar Pustakalaya (MPP) Nepali Romanized keyboard input, and Phonetic Roman Nepali with context-aware rules and cross-OS export bundles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
